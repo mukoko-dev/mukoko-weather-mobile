@@ -224,12 +224,10 @@ it("uses the last known position when the GPS gives no fresh fix", async () => {
 
 it("takes the fix when location is turned on in Settings and the app returns", async () => {
   let onChange: (s: string) => void = () => undefined;
-  jest
-    .spyOn(AppState, "addEventListener")
-    .mockImplementation((_t, fn) => {
-      onChange = fn as (s: string) => void;
-      return { remove: jest.fn() } as never;
-    });
+  jest.spyOn(AppState, "addEventListener").mockImplementation((_t, fn) => {
+    onChange = fn as (s: string) => void;
+    return { remove: jest.fn() } as never;
+  });
   loc.getForegroundPermissionsAsync.mockResolvedValue(
     permission("denied", false) as never,
   );
