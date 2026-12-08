@@ -116,7 +116,8 @@
     },
     "@typescript-eslint/typescript-estree": {
       "minimatch": "^11.0.1"
-    }
+    },
+    "cross-spawn": "^8.0.0"
   },
   "expo": {
     "install": {
