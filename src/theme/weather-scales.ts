@@ -73,7 +73,7 @@ export function seriesColor(key: SeriesKey, scheme: ColorSchemeName): string {
 /** `--chart-1..6`, the categorical mineral lines (model comparison). */
 export const WX_MODEL_LINES = {
   light: ["#4b0082", "#0047ab", "#2d6a4f", "#b8860b", "#c1440e", "#283593"],
-  dark: ["#b388ff", "#00b0ff", "#64ffda", "#ffd740", "#d4a574", "#3d5afe"],
+  dark: ["#b388ff", "#00b0ff", "#64ffda", "#ffd740", "#E1B07E", "#3d5afe"],
 } as const;
 
 /**
