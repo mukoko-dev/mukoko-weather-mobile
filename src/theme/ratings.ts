@@ -63,7 +63,7 @@ export const SEVERITY: Record<
 };
 
 /** `--color-severity-fg` and the `--mineral-*-fg`: text ON a filled colour. */
-export const ON_FILL = { light: "#ffffff", dark: "#0E0D0C" } as const;
+export const ON_FILL = { light: "#ffffff", dark: "#050504" } as const;
 
 const SEVERITY_NAMES: readonly SeverityName[] = [
   "low",
