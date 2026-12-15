@@ -90,7 +90,7 @@ export const lightPalette: Palette = {
 
 export const darkPalette: Palette = {
   // Tanzanite-dark scrim — matches web dark `--color-paper` zone (#1A0033 mood)
-  background: "#0A0A0A",
+  background: "#0E0D0C",
   // Translucent surface — lifts cards without flatness
   surface: "rgba(255, 255, 255, 0.05)",
   surfaceElevated: "rgba(255, 255, 255, 0.08)",
