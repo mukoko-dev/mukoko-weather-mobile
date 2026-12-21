@@ -48,11 +48,8 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      # Advisory for now: its dependency-version check compares against the live
-      # SDK 58 patch releases and currently reports patch drift (fix with
-      # `npx expo install --fix`, then drop continue-on-error to make it blocking).
+      # Keep the SDK dependency compatibility check blocking.
       - run: npx expo-doctor
-        continue-on-error: true
 
   bundle:
     name: bundle (${{ matrix.platform }})
