@@ -1,7 +1,8 @@
-# Runs on every push to main. Per platform: if a production build already exists
-# for the current native fingerprint, publish the JavaScript as an OTA update to
-# the `production` branch/channel; otherwise build the production app (no store
-# submit; see submit-stores.yml). Needs the EAS GitHub app linked to the repo.
+# Runs on every push to main. Reuse matching production builds for OTA updates.
+# Android retains automatic native builds; iOS native builds are manual-only
+# while distribution signing and cost controls are verified. A missing iOS
+# fingerprint match means no iOS OTA or native build. See build-ios-production.yml.
+# Store submission remains separate (submit-stores.yml).
 name: Release main
 
 on:
@@ -62,12 +63,3 @@ jobs:
     params:
       platform: ios
       branch: production
-
-  ios_build:
-    name: Build iOS production
-    needs: [ios_get_build]
-    if: ${{ !needs.ios_get_build.outputs.build_id }}
-    type: build
-    params:
-      platform: ios
-      profile: production
