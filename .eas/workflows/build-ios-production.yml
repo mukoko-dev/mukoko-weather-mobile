@@ -1,0 +1,11 @@
+# Manual only; run after verifying Apple distribution signing.
+# No automatic trigger and no store submission.
+name: Build iOS production
+
+jobs:
+  build_ios:
+    name: Build iOS production
+    type: build
+    params:
+      platform: ios
+      profile: production
